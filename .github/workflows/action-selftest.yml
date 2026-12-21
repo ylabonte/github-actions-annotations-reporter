@@ -18,7 +18,7 @@ jobs:
     name: Run the local composite action (dry-run)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       # The action delegates to `npx github-actions-annotations-reporter@<version>`,
       # which requires the package to exist on the npm registry. Before the first
