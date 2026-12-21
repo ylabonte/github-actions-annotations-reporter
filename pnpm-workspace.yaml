@@ -13,3 +13,8 @@ allowBuilds:
 # advisory.
 overrides:
   esbuild: '>=0.25.0'
+  # vitepress 1.6.x (latest stable) pins vite ^5.4, which receives no more
+  # security fixes. vite 6.4.x is API-compatible for vitepress 1.6 and carries
+  # the patches. Drop once vitepress 2 is stable.
+  'vitepress>vite': ^6.4.6
+  '@vitejs/plugin-vue>vite': ^6.4.6

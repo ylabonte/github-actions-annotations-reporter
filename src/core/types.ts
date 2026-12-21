@@ -90,12 +90,7 @@ export interface IssueRecord {
 }
 
 export type ReconcileActionKind =
-  | 'create'
-  | 'update'
-  | 'reopen'
-  | 'suppressed'
-  | 'auto-close'
-  | 'auto-close-hold';
+  'create' | 'update' | 'reopen' | 'suppressed' | 'auto-close' | 'auto-close-hold';
 
 export interface ReconcileAction {
   readonly kind: ReconcileActionKind;
